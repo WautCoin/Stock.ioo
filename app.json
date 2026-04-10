@@ -1,0 +1,25 @@
+{
+  "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+  "name": "Stock.ioo",
+  "publisher": "CC",
+  "version": "1.0.0.0",
+  "brief": "Stock management extension with Cost Center tracking",
+  "description": "Stock.ioo provides inventory and stock management for Dynamics 365 Business Central, featuring Cost Center (CC) allocation for stock items.",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
+  "dependencies": [],
+  "screenshots": [],
+  "platform": "22.0.0.0",
+  "application": "22.0.0.0",
+  "idRanges": [
+    {
+      "from": 50100,
+      "to": 50199
+    }
+  ],
+  "contextSensitiveHelpUrl": "",
+  "runtime": "11.0"
+}
